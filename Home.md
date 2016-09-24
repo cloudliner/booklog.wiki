@@ -14,5 +14,6 @@
 
 Heroku URL
 * https://pure-tor-50932.herokuapp.com/
+
 Travis CI URL
 * https://travis-ci.org/cloudliner/booklog
