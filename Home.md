@@ -8,6 +8,10 @@
     createdb booklog_development
     createdb booklog_test
 
+DB変更後に必要
+
+    bin/rake db:migrate
+
 ローカルでの動作確認
 
     bin/rails server -b 0.0.0.0
