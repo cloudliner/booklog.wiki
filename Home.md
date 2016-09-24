@@ -13,5 +13,6 @@
     bin/rails server -b 0.0.0.0
 
 Heroku URL
-
-https://pure-tor-50932.herokuapp.com/
+* https://pure-tor-50932.herokuapp.com/
+Travis CI URL
+* https://travis-ci.org/cloudliner/booklog
